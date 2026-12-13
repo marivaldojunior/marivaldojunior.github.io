@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marivaldo Júnior · Desenvolvedor Mobile Sênior</title>
+    <meta
+      name="description"
+      content="Desenvolvedor Mobile Sênior em Salvador, BA. Android, Flutter e .NET MAUI para coletores corporativos com código de barras e RFID, e full stack com .NET e React."
+    />
+    <meta name="author" content="Marivaldo Pereira de Oliveira Júnior" />
+    <link rel="canonical" href="https://marivaldojunior.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0b1120" />
+
+    <!-- Preview em redes sociais (LinkedIn, WhatsApp, X) -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://marivaldojunior.github.io/" />
+    <meta property="og:title" content="Marivaldo Júnior · Desenvolvedor Mobile Sênior" />
+    <meta
+      property="og:description"
+      content="Android, Flutter e .NET MAUI para coletores corporativos. Full stack com .NET e React. Projetos open source com IA no aparelho."
+    />
+    <meta property="og:image" content="https://github.com/marivaldojunior.png?size=400" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Aplica o tema salvo antes do React, para a página não piscar. -->
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches
+          document.documentElement.dataset.theme = saved || (prefersLight ? 'light' : 'dark')
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui">
+        Marivaldo Júnior, Desenvolvedor Mobile Sênior. Ative o JavaScript para ver o site, ou acesse
+        <a href="https://github.com/marivaldojunior">github.com/marivaldojunior</a>.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
