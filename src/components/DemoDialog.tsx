@@ -44,7 +44,14 @@ export function DemoDialog({ demo, onClose }: Props) {
               </button>
             </div>
           </div>
-          <iframe src={demo.url} title={`Demo de ${demo.title}`} className="demo-dialog__frame" />
+          <div className="demo-dialog__stage">
+            {/* Fica atrás do iframe transparente até o Flutter Web desenhar a primeira tela. */}
+            <div className="demo-dialog__loading" aria-hidden="true">
+              <span className="spinner" />
+              Carregando a demo em Flutter Web…
+            </div>
+            <iframe src={demo.url} title={`Demo de ${demo.title}`} className="demo-dialog__frame" />
+          </div>
         </div>
       )}
     </dialog>

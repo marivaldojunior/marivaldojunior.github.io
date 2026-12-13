@@ -842,12 +842,49 @@ ol {
   gap: 0.25rem;
 }
 
-.demo-dialog__frame {
+.demo-dialog__stage {
+  position: relative;
   flex: 1;
-  width: 100%;
-  border: 0;
-  background: #fff;
+  overflow: hidden;
   border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.demo-dialog__loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Transparente: o aviso de carregamento aparece até o Flutter desenhar a tela. */
+.demo-dialog__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color-scheme: normal;
 }
 
 /* ---------- Competências ---------- */

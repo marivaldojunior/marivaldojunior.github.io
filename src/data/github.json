@@ -1,6 +1,18 @@
 {
-  "fetchedAt": "2026-12-13T22:14:24.317Z",
+  "fetchedAt": "2026-12-13T22:21:21.787Z",
   "repos": [
+    {
+      "name": "marivaldojunior.github.io",
+      "description": "Site de apresentação: currículo e projetos. React + Vite no GitHub Pages.",
+      "url": "https://github.com/marivaldojunior/marivaldojunior.github.io",
+      "homepage": "https://marivaldojunior.github.io",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "pushedAt": "2026-12-13T22:15:51Z"
+    },
     {
       "name": "inventario_rfid",
       "description": "Conferência de inventário com RFID UHF e NFC em Flutter, com simulador de tags e painel em Flutter Web.",
