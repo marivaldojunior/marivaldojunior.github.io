@@ -40,7 +40,7 @@ export const profile = {
   title: 'Desenvolvedor Mobile Sênior',
   subtitle: 'Android · Flutter · .NET MAUI | Full Stack (.NET + React)',
   location: 'Salvador, BA',
-  avatar: `https://github.com/${githubUser}.png?size=320`,
+  avatar: '/foto-perfil.jpg',
   email: 'marivaldojunior235@gmail.com',
   links: {
     github: `https://github.com/${githubUser}`,
